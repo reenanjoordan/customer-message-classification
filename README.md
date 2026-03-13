@@ -20,6 +20,9 @@ O projeto foi desenvolvido como parte de um case técnico para uma posição de 
 ```
 customer-message-classification
 │
+├── assets
+│   └── category_distribution.png
+│
 ├── data
 │   ├── raw
 │   │   └── CASE_TECNICO.xlsx
@@ -43,6 +46,9 @@ customer-message-classification
 ```
 
 ### Descrição das Pastas
+
+**assets**
+Contém arquivos de visualização gerados automaticamente pelo pipeline, como gráficos de distribuição de categorias.
 
 **data/raw**
 Contém os dados originais utilizados no projeto.
@@ -172,6 +178,16 @@ Este arquivo contém:
 
 * mensagem original
 * categoria prevista pelo modelo
+
+---
+
+## Distribution of Predicted Categories
+
+O gráfico abaixo mostra a distribuição das categorias previstas pelo modelo após a classificação das mensagens.
+
+![Predicted Category Distribution](assets/category_distribution.png)
+
+Essa visualização permite identificar rapidamente quais tipos de solicitações ou problemas aparecem com maior frequência nas mensagens classificadas.
 
 ---
 
